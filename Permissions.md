@@ -1,0 +1,21 @@
+
+-    **proskywars.admin** - Access to all commands
+-    **proskywars.arena** - Access to arena setup commands
+-    **proskywars.signs** - Allow player to place SkyWars arenas signs.
+-    **proskywars.autojoin** - Access to autojoin command.
+-    **proskywars.mysteryboxadd** - Allow player to add a block as mystery box.
+-    **proskywars.mysteryboxremove** - Allow player to remove existing mystery box.
+-    **proskywars.holograms** - Allow player to set the stats hologram location.
+-    **proskywars.bypass** - Allow you to bypass the commands whitelist.
+-    **proskywars.coins** - Allow player to run commands to modify coins.
+-    **proskywars.souls** - Allow player to run commands to modify souls.
+-    **proskywars.shop** - Access to shop command.
+-    **proskywars.join** - Access to join command.
+-    **proskywars.joingui** - Access to arena selector using command.
+-    **proskywars.kitcreate** - Allow player to use commands to create new kits.
+-    **proskywars.5x** - Coins 5x multiplier for VIP players.
+-    **proskywars.4x** - Coins 4x multiplier for VIP players.
+-    **proskywars.3x** - Coins 3x multiplier for VIP players.
+-    **proskywars.2x** - Coins 2x multiplier for VIP players.
+-    **proskywars.souls1** - Set max amount of souls to config.yml option Souls.vip1Souls.
+-    **proskywars.souls2** - Set max amount of souls to config.yml option Souls.vip2Souls.
